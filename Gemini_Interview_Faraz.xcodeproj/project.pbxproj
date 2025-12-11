@@ -1,0 +1,680 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D0E57A682EEA5E8B00223A95 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A672EEA5E8B00223A95 /* AppDelegate.swift */; };
+		D0E57A6A2EEA5E8B00223A95 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A692EEA5E8B00223A95 /* SceneDelegate.swift */; };
+		D0E57A6C2EEA5E8B00223A95 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A6B2EEA5E8B00223A95 /* ViewController.swift */; };
+		D0E57A6F2EEA5E8B00223A95 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = D0E57A6E2EEA5E8B00223A95 /* Base */; };
+		D0E57A712EEA5E8C00223A95 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D0E57A702EEA5E8C00223A95 /* Assets.xcassets */; };
+		D0E57A742EEA5E8C00223A95 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = D0E57A732EEA5E8C00223A95 /* Base */; };
+		D0E57A7F2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A7E2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.swift */; };
+		D0E57A892EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A882EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.swift */; };
+		D0E57A8B2EEA5E8C00223A95 /* Gemini_Interview_FarazUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A8A2EEA5E8C00223A95 /* Gemini_Interview_FarazUITestsLaunchTests.swift */; };
+		D0E57A982EEA5EC600223A95 /* GeminiAudioPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A972EEA5EC600223A95 /* GeminiAudioPlayerView.swift */; };
+		D0E57A9E2EEA78E800223A95 /* GeminiColorsAndImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57A9D2EEA78E800223A95 /* GeminiColorsAndImages.swift */; };
+		D0E57AA12EEA7D5900223A95 /* GoogleSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D0E57A9F2EEA7D5900223A95 /* GoogleSans-Medium.ttf */; };
+		D0E57AA22EEA7D5900223A95 /* GoogleSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D0E57AA02EEA7D5900223A95 /* GoogleSans-Regular.ttf */; };
+		D0E57AAC2EEABA6300223A95 /* StateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57AAB2EEABA6300223A95 /* StateModel.swift */; };
+		D0E57AB02EEABCB100223A95 /* AudioPlayerProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57AAF2EEABCB100223A95 /* AudioPlayerProgressView.swift */; };
+		D0E57AB22EEABFF400223A95 /* ScrollableLabelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E57AB12EEABFF400223A95 /* ScrollableLabelView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D0E57A7B2EEA5E8C00223A95 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0E57A5C2EEA5E8B00223A95 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D0E57A632EEA5E8B00223A95;
+			remoteInfo = Gemini_Interview_Faraz;
+		};
+		D0E57A852EEA5E8C00223A95 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0E57A5C2EEA5E8B00223A95 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D0E57A632EEA5E8B00223A95;
+			remoteInfo = Gemini_Interview_Faraz;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D0E57A642EEA5E8B00223A95 /* Gemini_Interview_Faraz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gemini_Interview_Faraz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0E57A672EEA5E8B00223A95 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D0E57A692EEA5E8B00223A95 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D0E57A6B2EEA5E8B00223A95 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		D0E57A6E2EEA5E8B00223A95 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D0E57A702EEA5E8C00223A95 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D0E57A732EEA5E8C00223A95 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D0E57A752EEA5E8C00223A95 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D0E57A7A2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Gemini_Interview_FarazTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0E57A7E2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gemini_Interview_FarazTests.swift; sourceTree = "<group>"; };
+		D0E57A842EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Gemini_Interview_FarazUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0E57A882EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gemini_Interview_FarazUITests.swift; sourceTree = "<group>"; };
+		D0E57A8A2EEA5E8C00223A95 /* Gemini_Interview_FarazUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gemini_Interview_FarazUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		D0E57A972EEA5EC600223A95 /* GeminiAudioPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiAudioPlayerView.swift; sourceTree = "<group>"; };
+		D0E57A9D2EEA78E800223A95 /* GeminiColorsAndImages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiColorsAndImages.swift; sourceTree = "<group>"; };
+		D0E57A9F2EEA7D5900223A95 /* GoogleSans-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "GoogleSans-Medium.ttf"; sourceTree = "<group>"; };
+		D0E57AA02EEA7D5900223A95 /* GoogleSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "GoogleSans-Regular.ttf"; sourceTree = "<group>"; };
+		D0E57AAB2EEABA6300223A95 /* StateModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateModel.swift; sourceTree = "<group>"; };
+		D0E57AAF2EEABCB100223A95 /* AudioPlayerProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerProgressView.swift; sourceTree = "<group>"; };
+		D0E57AB12EEABFF400223A95 /* ScrollableLabelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollableLabelView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D0E57A612EEA5E8B00223A95 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0E57A772EEA5E8C00223A95 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0E57A812EEA5E8C00223A95 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D0E57A5B2EEA5E8B00223A95 = {
+			isa = PBXGroup;
+			children = (
+				D0E57A662EEA5E8B00223A95 /* Gemini_Interview_Faraz */,
+				D0E57A7D2EEA5E8C00223A95 /* Gemini_Interview_FarazTests */,
+				D0E57A872EEA5E8C00223A95 /* Gemini_Interview_FarazUITests */,
+				D0E57A652EEA5E8B00223A95 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D0E57A652EEA5E8B00223A95 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57A642EEA5E8B00223A95 /* Gemini_Interview_Faraz.app */,
+				D0E57A7A2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.xctest */,
+				D0E57A842EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D0E57A662EEA5E8B00223A95 /* Gemini_Interview_Faraz */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57AAE2EEABA8F00223A95 /* ViewModels */,
+				D0E57AAD2EEABA8900223A95 /* Views */,
+				D0E57AAA2EEABA5400223A95 /* Models */,
+				D0E57A9C2EEA78CC00223A95 /* GeminiColors */,
+				D0E57A992EEA629200223A95 /* Fonts */,
+				D0E57A672EEA5E8B00223A95 /* AppDelegate.swift */,
+				D0E57A692EEA5E8B00223A95 /* SceneDelegate.swift */,
+				D0E57A6B2EEA5E8B00223A95 /* ViewController.swift */,
+				D0E57A6D2EEA5E8B00223A95 /* Main.storyboard */,
+				D0E57A702EEA5E8C00223A95 /* Assets.xcassets */,
+				D0E57A722EEA5E8C00223A95 /* LaunchScreen.storyboard */,
+				D0E57A752EEA5E8C00223A95 /* Info.plist */,
+			);
+			path = Gemini_Interview_Faraz;
+			sourceTree = "<group>";
+		};
+		D0E57A7D2EEA5E8C00223A95 /* Gemini_Interview_FarazTests */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57A7E2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.swift */,
+			);
+			path = Gemini_Interview_FarazTests;
+			sourceTree = "<group>";
+		};
+		D0E57A872EEA5E8C00223A95 /* Gemini_Interview_FarazUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57A882EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.swift */,
+				D0E57A8A2EEA5E8C00223A95 /* Gemini_Interview_FarazUITestsLaunchTests.swift */,
+			);
+			path = Gemini_Interview_FarazUITests;
+			sourceTree = "<group>";
+		};
+		D0E57A992EEA629200223A95 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57A9F2EEA7D5900223A95 /* GoogleSans-Medium.ttf */,
+				D0E57AA02EEA7D5900223A95 /* GoogleSans-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		D0E57A9C2EEA78CC00223A95 /* GeminiColors */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57A9D2EEA78E800223A95 /* GeminiColorsAndImages.swift */,
+			);
+			path = GeminiColors;
+			sourceTree = "<group>";
+		};
+		D0E57AAA2EEABA5400223A95 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57AAB2EEABA6300223A95 /* StateModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D0E57AAD2EEABA8900223A95 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D0E57A972EEA5EC600223A95 /* GeminiAudioPlayerView.swift */,
+				D0E57AAF2EEABCB100223A95 /* AudioPlayerProgressView.swift */,
+				D0E57AB12EEABFF400223A95 /* ScrollableLabelView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D0E57AAE2EEABA8F00223A95 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D0E57A632EEA5E8B00223A95 /* Gemini_Interview_Faraz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0E57A8E2EEA5E8C00223A95 /* Build configuration list for PBXNativeTarget "Gemini_Interview_Faraz" */;
+			buildPhases = (
+				D0E57A602EEA5E8B00223A95 /* Sources */,
+				D0E57A612EEA5E8B00223A95 /* Frameworks */,
+				D0E57A622EEA5E8B00223A95 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Gemini_Interview_Faraz;
+			productName = Gemini_Interview_Faraz;
+			productReference = D0E57A642EEA5E8B00223A95 /* Gemini_Interview_Faraz.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D0E57A792EEA5E8C00223A95 /* Gemini_Interview_FarazTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0E57A912EEA5E8C00223A95 /* Build configuration list for PBXNativeTarget "Gemini_Interview_FarazTests" */;
+			buildPhases = (
+				D0E57A762EEA5E8C00223A95 /* Sources */,
+				D0E57A772EEA5E8C00223A95 /* Frameworks */,
+				D0E57A782EEA5E8C00223A95 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D0E57A7C2EEA5E8C00223A95 /* PBXTargetDependency */,
+			);
+			name = Gemini_Interview_FarazTests;
+			productName = Gemini_Interview_FarazTests;
+			productReference = D0E57A7A2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D0E57A832EEA5E8C00223A95 /* Gemini_Interview_FarazUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0E57A942EEA5E8C00223A95 /* Build configuration list for PBXNativeTarget "Gemini_Interview_FarazUITests" */;
+			buildPhases = (
+				D0E57A802EEA5E8C00223A95 /* Sources */,
+				D0E57A812EEA5E8C00223A95 /* Frameworks */,
+				D0E57A822EEA5E8C00223A95 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D0E57A862EEA5E8C00223A95 /* PBXTargetDependency */,
+			);
+			name = Gemini_Interview_FarazUITests;
+			productName = Gemini_Interview_FarazUITests;
+			productReference = D0E57A842EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D0E57A5C2EEA5E8B00223A95 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					D0E57A632EEA5E8B00223A95 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					D0E57A792EEA5E8C00223A95 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = D0E57A632EEA5E8B00223A95;
+					};
+					D0E57A832EEA5E8C00223A95 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = D0E57A632EEA5E8B00223A95;
+					};
+				};
+			};
+			buildConfigurationList = D0E57A5F2EEA5E8B00223A95 /* Build configuration list for PBXProject "Gemini_Interview_Faraz" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D0E57A5B2EEA5E8B00223A95;
+			productRefGroup = D0E57A652EEA5E8B00223A95 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0E57A632EEA5E8B00223A95 /* Gemini_Interview_Faraz */,
+				D0E57A792EEA5E8C00223A95 /* Gemini_Interview_FarazTests */,
+				D0E57A832EEA5E8C00223A95 /* Gemini_Interview_FarazUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D0E57A622EEA5E8B00223A95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0E57A712EEA5E8C00223A95 /* Assets.xcassets in Resources */,
+				D0E57AA12EEA7D5900223A95 /* GoogleSans-Medium.ttf in Resources */,
+				D0E57A742EEA5E8C00223A95 /* Base in Resources */,
+				D0E57AA22EEA7D5900223A95 /* GoogleSans-Regular.ttf in Resources */,
+				D0E57A6F2EEA5E8B00223A95 /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0E57A782EEA5E8C00223A95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0E57A822EEA5E8C00223A95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D0E57A602EEA5E8B00223A95 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0E57A6C2EEA5E8B00223A95 /* ViewController.swift in Sources */,
+				D0E57AAC2EEABA6300223A95 /* StateModel.swift in Sources */,
+				D0E57AB22EEABFF400223A95 /* ScrollableLabelView.swift in Sources */,
+				D0E57A9E2EEA78E800223A95 /* GeminiColorsAndImages.swift in Sources */,
+				D0E57A982EEA5EC600223A95 /* GeminiAudioPlayerView.swift in Sources */,
+				D0E57A682EEA5E8B00223A95 /* AppDelegate.swift in Sources */,
+				D0E57AB02EEABCB100223A95 /* AudioPlayerProgressView.swift in Sources */,
+				D0E57A6A2EEA5E8B00223A95 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0E57A762EEA5E8C00223A95 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0E57A7F2EEA5E8C00223A95 /* Gemini_Interview_FarazTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0E57A802EEA5E8C00223A95 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0E57A8B2EEA5E8C00223A95 /* Gemini_Interview_FarazUITestsLaunchTests.swift in Sources */,
+				D0E57A892EEA5E8C00223A95 /* Gemini_Interview_FarazUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D0E57A7C2EEA5E8C00223A95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D0E57A632EEA5E8B00223A95 /* Gemini_Interview_Faraz */;
+			targetProxy = D0E57A7B2EEA5E8C00223A95 /* PBXContainerItemProxy */;
+		};
+		D0E57A862EEA5E8C00223A95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D0E57A632EEA5E8B00223A95 /* Gemini_Interview_Faraz */;
+			targetProxy = D0E57A852EEA5E8C00223A95 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D0E57A6D2EEA5E8B00223A95 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D0E57A6E2EEA5E8B00223A95 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		D0E57A722EEA5E8C00223A95 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D0E57A732EEA5E8C00223A95 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D0E57A8C2EEA5E8C00223A95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D0E57A8D2EEA5E8C00223A95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D0E57A8F2EEA5E8C00223A95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R93Y74W8J5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gemini_Interview_Faraz/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "faraz.Gemini-Interview-Faraz";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D0E57A902EEA5E8C00223A95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R93Y74W8J5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Gemini_Interview_Faraz/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "faraz.Gemini-Interview-Faraz";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D0E57A922EEA5E8C00223A95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R93Y74W8J5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "faraz.Gemini-Interview-FarazTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Gemini_Interview_Faraz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Gemini_Interview_Faraz";
+			};
+			name = Debug;
+		};
+		D0E57A932EEA5E8C00223A95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R93Y74W8J5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "faraz.Gemini-Interview-FarazTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Gemini_Interview_Faraz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Gemini_Interview_Faraz";
+			};
+			name = Release;
+		};
+		D0E57A952EEA5E8C00223A95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R93Y74W8J5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "faraz.Gemini-Interview-FarazUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Gemini_Interview_Faraz;
+			};
+			name = Debug;
+		};
+		D0E57A962EEA5E8C00223A95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R93Y74W8J5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "faraz.Gemini-Interview-FarazUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Gemini_Interview_Faraz;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D0E57A5F2EEA5E8B00223A95 /* Build configuration list for PBXProject "Gemini_Interview_Faraz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0E57A8C2EEA5E8C00223A95 /* Debug */,
+				D0E57A8D2EEA5E8C00223A95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0E57A8E2EEA5E8C00223A95 /* Build configuration list for PBXNativeTarget "Gemini_Interview_Faraz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0E57A8F2EEA5E8C00223A95 /* Debug */,
+				D0E57A902EEA5E8C00223A95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0E57A912EEA5E8C00223A95 /* Build configuration list for PBXNativeTarget "Gemini_Interview_FarazTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0E57A922EEA5E8C00223A95 /* Debug */,
+				D0E57A932EEA5E8C00223A95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0E57A942EEA5E8C00223A95 /* Build configuration list for PBXNativeTarget "Gemini_Interview_FarazUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0E57A952EEA5E8C00223A95 /* Debug */,
+				D0E57A962EEA5E8C00223A95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D0E57A5C2EEA5E8B00223A95 /* Project object */;
+}
